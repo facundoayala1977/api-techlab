@@ -57,7 +57,7 @@ spring.datasource.password=
 Cómo ejecutar el proyecto
 
 1. Clonar el repositorio
-git clone https://github.com/usuario/api-techlab.git
+git clone https://github.com/facundoayala1977/api-techlab.git
 2. Abrir el proyecto en VS Code o IntelliJ
 
 3. Crear la base de datos tienda
